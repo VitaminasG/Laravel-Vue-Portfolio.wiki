@@ -1,5 +1,7 @@
 ## TODO
+
 * Create a storyboard "How the project started".
+* Create blog style **Tutorials** for different approach.
 
 * Clean the VueJs View and Component code.
 
